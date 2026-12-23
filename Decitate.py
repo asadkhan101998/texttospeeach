@@ -43,7 +43,7 @@ WHISPER_DEVICE  = "cpu"       # "cuda" if you have an NVIDIA GPU
 WHISPER_COMPUTE = "int8"      # "float16" with cuda
 LANGUAGE        = None        # None = auto-detect; "en", "hi", etc. to force
 
-USE_LLM      = False                     # flip True once Ollama is set up
+USE_LLM      = True                      # flip True once Ollama is set up
 OLLAMA_URL   = "http://localhost:11434/api/generate"
 OLLAMA_MODEL = "llama3.2"
 
